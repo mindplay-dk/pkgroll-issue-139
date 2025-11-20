@@ -1,0 +1,13 @@
+{
+  "compilerOptions": {
+    "experimentalDecorators": true,
+    "esModuleInterop": true,
+    "module": "Preserve", // Disallow features that require cross-file awareness
+    "moduleDetection": "force", // Treat files as modules even if it doesn't use import/export
+    "moduleResolution": "bundler",
+    "isolatedModules": true,
+    "target": "es2024",
+    "allowJs": true,
+    "outDir": "dist"
+  }
+}
